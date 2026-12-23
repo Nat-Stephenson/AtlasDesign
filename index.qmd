@@ -18,7 +18,7 @@ title-block-banner: false
 <div class="popular"><span>Popular:</span><a href="packages_projects_tools.html">Simulation</a><a href="techniques.html">Forecasting</a><a href="packages_projects_tools.html">R</a><a href="packages_projects_tools.html">Python</a></div>
 <div class="hero-stats"><strong><span>500+</span> open resources</strong><strong><span>6</span> collections</strong><strong><span>100%</span> free to access</strong></div>
 :::
-<div class="hero-art" aria-hidden="true"><img src="assets/atlas-navigation-hero.png" alt=""></div>
+<div class="hero-art" aria-hidden="true"><img src="assets/atlas-new-logo.PNG" alt=""></div>
 :::
 :::
 
