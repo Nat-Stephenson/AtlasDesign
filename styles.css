@@ -61,7 +61,7 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-h1.title {margin-inline: 20px }
+h1.title {margin-inline: 20px}
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; }
 body > header + div, #quarto-content { margin: 0; padding: 0; }
 main.content { max-width: none; margin: 0; padding: 0; }
