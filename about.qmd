@@ -1,0 +1,22 @@
+---
+title: "About the Atlas"
+page-layout: full
+title-block-banner: false
+---
+
+::: {.page-hero}
+::: {.site-shell}
+<p class="eyebrow light">About the Atlas</p>
+<h1>Open knowledge for public benefit</h1>
+<p>The Healthcare Analytics Atlas helps useful work travel further by making trusted resources easier to find and reuse.</p>
+:::
+:::
+
+::: {.section .site-shell}
+<div class="section-heading"><div><p class="eyebrow">Our principles</p><h2>A directory shaped by its community</h2></div><p>Built around openness, practical value and collaboration across organisational boundaries.</p></div>
+<div class="values-grid">
+<article><span>01</span><h3>Open by default</h3><p>Resources should be accessible, reusable and easy to share.</p></article>
+<article><span>02</span><h3>Useful in practice</h3><p>Every entry should help someone learn, decide or build.</p></article>
+<article><span>03</span><h3>Community led</h3><p>The Atlas grows through generous contributions from its users.</p></article>
+</div>
+:::

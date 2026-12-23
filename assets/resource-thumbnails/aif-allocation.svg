@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Place-based allocation clusters and connecting pathways</title>
+  <rect width="640" height="360" fill="#eaf4f8"/>
+  <path d="M0 292C122 226 170 306 278 244s167-26 362-137v253H0Z" fill="#dff5f1"/>
+  <path d="M80 258C177 179 226 231 318 164s147-31 243-92" fill="none" stroke="#005eb8" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#fff" stroke="#008f78" stroke-width="7">
+    <circle cx="104" cy="239" r="30"/><circle cx="221" cy="215" r="25"/><circle cx="330" cy="155" r="34"/><circle cx="455" cy="123" r="26"/><circle cx="551" cy="77" r="31"/>
+  </g>
+  <g fill="#ffb81c">
+    <circle cx="94" cy="231" r="7"/><circle cx="112" cy="248" r="7"/><circle cx="214" cy="210" r="6"/><circle cx="229" cy="222" r="6"/><circle cx="318" cy="151" r="7"/><circle cx="338" cy="164" r="7"/><circle cx="455" cy="122" r="7"/><circle cx="548" cy="75" r="8"/>
+  </g>
+  <path d="M62 71h179M62 94h124" stroke="#16324f" stroke-width="13" stroke-linecap="round" opacity=".82"/>
+</svg>

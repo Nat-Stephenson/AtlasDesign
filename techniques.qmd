@@ -1,0 +1,22 @@
+---
+title: "Methods & visuals"
+page-layout: full
+title-block-banner: false
+---
+
+::: {.page-hero}
+::: {.site-shell}
+<p class="eyebrow light">Methods &amp; visuals</p>
+<h1>Make complex analysis clearer</h1>
+<p>Explore analytical techniques, visual examples and reusable approaches for common healthcare challenges.</p>
+:::
+:::
+
+::: {.section .site-shell}
+<div class="filter-panel"><div><span>Filter the collection</span><strong>Choose a method</strong></div><div class="pills" data-filter-group data-target="methods"><button class="active" data-filter="all">All</button><button data-filter="modelling">Modelling</button><button data-filter="forecasting">Forecasting</button><button data-filter="visualisation">Visualisation</button></div></div>
+<div class="resource-grid">
+<article class="resource-card" data-filter-target="methods" data-categories="modelling"><span class="resource-thumb"><img src="assets/resource-thumbnails/des-simulation.svg" alt="Discrete-event simulation pathway"></span><span>Operational research</span><h3>Discrete-event simulation</h3><p>Model patient pathways, queues and constrained healthcare systems.</p></article>
+<article class="resource-card" data-filter-target="methods" data-categories="forecasting"><span class="resource-thumb"><img src="assets/resource-thumbnails/demand-forecasting.svg" alt="Healthcare demand forecast with confidence range"></span><span>Time series</span><h3>Demand forecasting</h3><p>Understand and forecast changing service demand.</p></article>
+<article class="resource-card" data-filter-target="methods" data-categories="visualisation"><span class="resource-thumb"><img src="assets/resource-thumbnails/reproducible-visualisation.svg" alt="Reproducible healthcare data dashboard"></span><span>Communication</span><h3>Reproducible visualisation</h3><p>Create clear, accessible charts that update with new data.</p></article>
+</div>
+:::

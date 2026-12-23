@@ -1,0 +1,15 @@
+---
+title: "Community pharmacy workforce model"
+page-layout: full
+title-block-banner: false
+---
+::: {.page-hero .detail-hero}
+::: {.site-shell}
+<p class="eyebrow light">Project · Python</p>
+<h1>Community pharmacy workforce model</h1>
+<p>Open-data workforce projections and gap analysis for pharmacists and pharmacy technicians.</p>
+:::
+:::
+::: {.section .site-shell}
+{{< include _resource-template.md >}}
+:::

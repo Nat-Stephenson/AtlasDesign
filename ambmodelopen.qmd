@@ -1,0 +1,15 @@
+---
+title: "AmbModelOpen"
+page-layout: full
+title-block-banner: false
+---
+::: {.page-hero .detail-hero}
+::: {.site-shell}
+<p class="eyebrow light">Project · R</p>
+<h1>AmbModelOpen</h1>
+<p>An open discrete-event simulation for exploring ambulance resource and job cycle scenarios.</p>
+:::
+:::
+::: {.section .site-shell}
+{{< include _resource-template.md >}}
+:::

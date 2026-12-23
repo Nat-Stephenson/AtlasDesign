@@ -1,0 +1,11 @@
+{
+  "name": "figma-make-app",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "bash scripts/quarto.sh preview --host 0.0.0.0 --port ${PORT:-8443} --no-browser",
+    "build": "bash scripts/quarto.sh render",
+    "preview": "bash scripts/quarto.sh preview --no-browser",
+    "format": "bash scripts/quarto.sh render"
+  }
+}

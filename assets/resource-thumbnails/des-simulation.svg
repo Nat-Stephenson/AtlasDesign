@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Discrete-event simulation pathway</title>
+  <rect width="640" height="360" fill="#002b49"/>
+  <path d="M81 182h88l48-79 91 160 75-127 58 46h118" fill="none" stroke="#41b6e6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#ffb81c" stroke="#002b49" stroke-width="8">
+    <circle cx="82" cy="182" r="24"/><circle cx="217" cy="103" r="24"/><circle cx="308" cy="263" r="24"/><circle cx="383" cy="136" r="24"/><circle cx="441" cy="182" r="24"/><circle cx="559" cy="182" r="24"/>
+  </g>
+  <path d="M73 65h205M73 89h130" stroke="#d5e8f1" stroke-width="12" stroke-linecap="round" opacity=".82"/>
+  <path d="M475 270h84M505 244v52" stroke="#00a9ce" stroke-width="8" stroke-linecap="round"/>
+</svg>

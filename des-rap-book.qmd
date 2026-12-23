@@ -1,0 +1,15 @@
+---
+title: "DES RAP Book"
+page-layout: full
+title-block-banner: false
+---
+::: {.page-hero .detail-hero}
+::: {.site-shell}
+<p class="eyebrow light">Learning · Python &amp; R</p>
+<h1>DES RAP Book</h1>
+<p>A practical guide to building reproducible discrete-event simulation models in Python and R.</p>
+:::
+:::
+::: {.section .site-shell}
+{{< include _resource-template.md >}}
+:::

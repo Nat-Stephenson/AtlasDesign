@@ -1,0 +1,27 @@
+---
+title: "Learning & communities"
+page-layout: full
+title-block-banner: false
+---
+
+::: {.page-hero}
+::: {.site-shell}
+<p class="eyebrow light">Learn &amp; connect</p>
+<h1>Build skills. Share knowledge.</h1>
+<p>Find books, courses, tutorials and communities made for people working across healthcare analytics and decision science.</p>
+:::
+:::
+
+::: {.section .site-shell}
+<div class="learning-filter" data-filter-group data-target="learning">
+<div class="filter-row"><div><span>Contents</span><strong>Books and training</strong></div><div class="pills"><button class="active" data-filter="all" aria-pressed="true">Books</button><button data-filter="healthcare">Healthcare-specific</button><button data-filter="general">General open analytics</button><button data-filter="paid">Paid books</button><button data-filter="courses">Training</button><button data-filter="communities">Communities</button></div></div>
+<div class="filter-row"><div><span>Categories</span><strong>All resources</strong></div><div class="pills"><button data-filter="all">All (41)</button><button data-filter="asynchronous">Asynchronous (12)</button><button data-filter="books">Books (10)</button><button data-filter="communities">Communities (6)</button><button data-filter="courses">Courses (14)</button><button data-filter="reference">Courses and Training or Reference Materials (41)</button><button data-filter="visualisation">Data Visualisation (4)</button><button data-filter="forecasting">Forecasting (1)</button><button data-filter="general">General Open Analytics (3)</button><button data-filter="bottlenecks">Identifying Bottlenecks (4)</button><button data-filter="interactive">Interactive Learning Tools (1)</button><button data-filter="ml">Machine Learning (5)</button><button data-filter="paid">Paid Resources (1)</button><button data-filter="rap">RAP (5)</button><button data-filter="talks">Recorded Talks (9)</button><button data-filter="sites">Reference Sites (1)</button><button data-filter="planning">Service Planning (10)</button><button data-filter="synchronous">Synchronous (2)</button><button data-filter="travel">Travel Times (2)</button><button data-filter="web">Web Interface Creation (2)</button></div></div>
+</div>
+<div class="section-heading"><div><p class="eyebrow">Learn &amp; connect</p><h2>Explore the collection</h2></div><p>Start with practical learning resources, then connect with peers applying the same methods.</p></div>
+<div class="resource-grid">
+<a class="resource-card" data-filter-target="learning" data-categories="books|asynchronous|reference|general|sites" href="des-rap-book.html"><span class="resource-thumb"><img src="assets/resource-thumbnails/des-simulation.svg" alt="Discrete-event simulation pathway"></span><span>Book · Python &amp; R</span><h3>DES RAP Book</h3><p>A hands-on guide to reproducible discrete-event simulation.</p><b>View resource →</b></a>
+<a class="resource-card" data-filter-target="learning" data-categories="communities|synchronous|rap" href="https://nhsrcommunity.com/"><span class="resource-thumb"><img src="assets/resource-thumbnails/nhsr-community.svg" alt="Connected healthcare analytics community"></span><span>Community · Open to all</span><h3>NHS-R Community</h3><p>A welcoming community supporting the use of R across healthcare.</p><b>View resource →</b></a>
+<a class="resource-card" data-filter-target="learning" data-categories="courses|asynchronous|reference|ml" href="contributing.html"><span class="resource-thumb"><img src="assets/resource-thumbnails/python-health-data.svg" alt="Python code and healthcare data chart"></span><span>Course · Python</span><h3>Python for Health Data Science</h3><p>Practical tutorials for analysts building confidence with Python.</p><b>View resource →</b></a>
+</div>
+<div class="empty-state" data-empty="learning" hidden>No preview resources are available in this category yet.</div>
+:::

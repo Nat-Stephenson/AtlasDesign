@@ -1,0 +1,22 @@
+---
+title: "Recordings"
+page-layout: full
+title-block-banner: false
+---
+
+::: {.page-hero}
+::: {.site-shell}
+<p class="eyebrow light">Watch &amp; listen</p>
+<h1>Ideas worth revisiting</h1>
+<p>Explore talks, webinars and workshops from a growing community of healthcare analysts and decision scientists.</p>
+:::
+:::
+
+::: {.section .site-shell}
+<div class="filter-panel"><div><span>Filter the collection</span><strong>Choose a topic</strong></div><div class="pills" data-filter-group data-target="recordings"><button class="active" data-filter="all">All</button><button data-filter="modelling">Data &amp; modelling</button><button data-filter="open-source">Open source</button><button data-filter="visualisation">Visualisation</button></div></div>
+<div class="video-grid">
+<article class="video-card" data-filter-target="recordings" data-categories="modelling"><iframe src="https://www.youtube-nocookie.com/embed/bXg37CCbDtU?rel=0" title="Using open data to model elective waiting lists" loading="lazy" allowfullscreen></iframe><div><span>Conference talk · 18 min</span><h3>Using open data to model elective waiting lists</h3></div></article>
+<article class="video-card" data-filter-target="recordings" data-categories="open-source"><iframe src="https://www.youtube-nocookie.com/embed/tH057N-iiTo?rel=0" title="The story of patientflow" loading="lazy" allowfullscreen></iframe><div><span>Conference talk · 18 min</span><h3>The story of patientflow: from prototype to Python package</h3></div></article>
+<article class="video-card" data-filter-target="recordings" data-categories="visualisation"><iframe src="https://www.youtube-nocookie.com/embed/glJ9rBBrP7o?rel=0" title="Beautifully reproducible data visualisation" loading="lazy" allowfullscreen></iframe><div><span>Conference talk · 26 min</span><h3>Beautifully reproducible data visualisation</h3></div></article>
+</div>
+:::

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Python code and healthcare data chart</title>
+  <rect width="640" height="360" fill="#002b49"/>
+  <rect x="55" y="51" width="530" height="258" rx="18" fill="#f5f9fc"/>
+  <circle cx="82" cy="78" r="7" fill="#ffb81c"/><circle cx="105" cy="78" r="7" fill="#00a9ce"/><circle cx="128" cy="78" r="7" fill="#008f78"/>
+  <path d="m108 144-30 27 30 27M171 138l-34 68M200 144l30 27-30 27" fill="none" stroke="#005eb8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M286 240h238M305 228v-47M350 228v-78M395 228v-38M440 228v-105M485 228v-71" stroke="#bdd0dc" stroke-width="15"/>
+  <path d="m296 198 55-39 46 19 44-68 46 29" fill="none" stroke="#008f78" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M286 124h83M286 147h47" stroke="#16324f" stroke-width="10" stroke-linecap="round" opacity=".65"/>
+</svg>

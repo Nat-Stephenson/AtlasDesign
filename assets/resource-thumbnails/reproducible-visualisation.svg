@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Reproducible healthcare data visualisation dashboard</title>
+  <rect width="640" height="360" fill="#eaf4f8"/>
+  <rect x="46" y="39" width="548" height="282" rx="18" fill="#fff" stroke="#d3e2ea" stroke-width="4"/>
+  <path d="M46 98h548M215 98v223" stroke="#d3e2ea" stroke-width="4"/>
+  <circle cx="75" cy="69" r="7" fill="#ffb81c"/><circle cx="98" cy="69" r="7" fill="#00a9ce"/><circle cx="121" cy="69" r="7" fill="#008f78"/>
+  <path d="M77 139h98M77 164h72M77 219h98M77 244h55" stroke="#65849a" stroke-width="11" stroke-linecap="round" opacity=".7"/>
+  <g transform="translate(250 132)"><circle cx="68" cy="69" r="61" fill="none" stroke="#dff5f1" stroke-width="26"/><path d="M68 8a61 61 0 0 1 55 87" fill="none" stroke="#008f78" stroke-width="26"/><path d="M123 95a61 61 0 0 1-81 30" fill="none" stroke="#00a9ce" stroke-width="26"/></g>
+  <path d="M418 270h130M433 253v-48M470 253v-79M507 253v-35M544 253v-104" stroke="#005eb8" stroke-width="16"/>
+</svg>

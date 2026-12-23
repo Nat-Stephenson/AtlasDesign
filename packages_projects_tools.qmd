@@ -1,0 +1,24 @@
+---
+title: "Tools & projects"
+page-layout: full
+title-block-banner: false
+---
+
+::: {.page-hero}
+::: {.site-shell}
+<p class="eyebrow light">Tools &amp; projects</p>
+<h1>Practical work, ready to explore</h1>
+<p>Browse open-source packages, models and applications made by the healthcare analytics community.</p>
+:::
+:::
+
+::: {.section .site-shell}
+<div class="filter-panel"><div><span>Filter the collection</span><strong>Choose a format or language</strong></div><div class="pills" data-filter-group data-target="tools"><button class="active" data-filter="all" aria-pressed="true">All</button><button data-filter="tools">Tools</button><button data-filter="projects">Projects</button><button data-filter="python">Python</button><button data-filter="r">R</button></div></div>
+<div class="section-heading"><div><p class="eyebrow">Browse</p><h2>Explore the collection</h2></div><p>Find reusable work and practical starting points for common health and care challenges.</p></div>
+<div class="resource-grid">
+<a class="resource-card" data-filter-target="tools" data-categories="tools|python" href="aif-allocation-tool.html"><span class="resource-thumb"><img src="assets/resource-thumbnails/aif-allocation.svg" alt="Place-based allocation clusters and pathways"></span><span>Tool · Python</span><h3>AIF ICB Place Based Allocation Tool</h3><p>Needs-based allocation across clusters of GP practices.</p><b>View resource →</b></a>
+<a class="resource-card" data-filter-target="tools" data-categories="projects|r" href="ambmodelopen.html"><span class="resource-thumb"><img src="assets/resource-thumbnails/ambulance-model.svg" alt="Ambulance response route and timeline"></span><span>Project · R</span><h3>AmbModelOpen</h3><p>Explore ambulance resource and job cycle scenarios.</p><b>View resource →</b></a>
+<a class="resource-card" data-filter-target="tools" data-categories="projects|python" href="community-pharmacy-workforce-model.html"><span class="resource-thumb"><img src="assets/resource-thumbnails/pharmacy-workforce.svg" alt="Community pharmacy workforce projections"></span><span>Project · Python</span><h3>Community pharmacy workforce model</h3><p>Open-data workforce projections and gap analysis.</p><b>View resource →</b></a>
+<a class="resource-card" data-filter-target="tools" data-categories="tools|python|r" href="des-rap-book.html"><span class="resource-thumb"><img src="assets/resource-thumbnails/des-simulation.svg" alt="Discrete-event simulation pathway"></span><span>Learning tool · Python &amp; R</span><h3>DES RAP Book</h3><p>Build reproducible discrete-event simulation models.</p><b>View resource →</b></a>
+</div>
+:::

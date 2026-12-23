@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Connected healthcare analytics community</title>
+  <rect width="640" height="360" fill="#eaf4f8"/>
+  <g stroke="#41b6e6" stroke-width="6" opacity=".8"><path d="M320 177 139 92M320 177 121 266M320 177 505 83M320 177 526 270M139 92l-18 174M505 83l21 187"/></g>
+  <g fill="#fff" stroke="#005eb8" stroke-width="8"><circle cx="320" cy="177" r="51"/><circle cx="139" cy="92" r="32"/><circle cx="121" cy="266" r="32"/><circle cx="505" cy="83" r="32"/><circle cx="526" cy="270" r="32"/></g>
+  <g fill="#008f78"><circle cx="320" cy="165" r="15"/><path d="M290 205c5-25 55-25 61 0Z"/><circle cx="139" cy="84" r="9"/><path d="M121 108c4-15 32-15 36 0Z"/><circle cx="505" cy="75" r="9"/><path d="M487 99c4-15 32-15 36 0Z"/></g>
+</svg>

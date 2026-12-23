@@ -1,0 +1,15 @@
+---
+title: "AIF ICB Place Based Allocation Tool"
+page-layout: full
+title-block-banner: false
+---
+::: {.page-hero .detail-hero}
+::: {.site-shell}
+<p class="eyebrow light">Tool · Python</p>
+<h1>AIF ICB Place Based Allocation Tool</h1>
+<p>A Python tool helping Integrated Care Boards perform needs-based allocation across clusters of GP practices.</p>
+:::
+:::
+::: {.section .site-shell}
+{{< include _resource-template.md >}}
+:::

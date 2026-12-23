@@ -1,0 +1,24 @@
+---
+title: "Contribute"
+page-layout: full
+title-block-banner: false
+---
+
+::: {.page-hero}
+::: {.site-shell}
+<p class="eyebrow light">Contribute</p>
+<h1>Help the community find great work</h1>
+<p>Suggest a tool, project, learning resource or recording that deserves a place in the Atlas.</p>
+:::
+:::
+
+::: {.section .site-shell}
+<div class="section-heading"><div><p class="eyebrow">Share your work</p><h2>Suggest a resource</h2></div><p>Submissions are reviewed for relevance, accessibility and usefulness.</p></div>
+<form class="contribution-form" action="mailto:hello@healthcare-atlas.org" method="post" enctype="text/plain">
+<label>Resource name<input name="resource" required placeholder="What is the resource called?"></label>
+<label>Resource type<select name="type" required><option value="">Choose a type</option><option>Tool or project</option><option>Learning resource</option><option>Recording</option><option>Method or visual</option></select></label>
+<label class="full">Link to the resource<input name="url" type="url" required placeholder="https://"></label>
+<label class="full">Why should it be included?<textarea name="reason" rows="5" required placeholder="Tell us how it helps the community."></textarea></label>
+<button class="button button-primary full" type="submit">Submit resource →</button>
+</form>
+:::

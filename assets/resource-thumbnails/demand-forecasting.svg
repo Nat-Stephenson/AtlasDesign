@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Healthcare demand forecast with confidence range</title>
+  <rect width="640" height="360" fill="#f5f9fc"/>
+  <path d="M65 291h522M65 64v227" stroke="#bdd0dc" stroke-width="5"/>
+  <path d="M67 243c58-28 85-5 127-55s75-25 121-75 92-14 143-43 88 0 126-20v142c-57 12-99-19-151 12s-92-5-144 27-93-2-130 27-65 12-92 23Z" fill="#dff5f1"/>
+  <path d="M67 243c58-28 85-5 127-55s75-25 121-75 92-14 143-43 88 0 126-20" fill="none" stroke="#005eb8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M316 113c54-20 92-10 142-43s88 0 126-20" fill="none" stroke="#ffb81c" stroke-width="7" stroke-dasharray="12 14" stroke-linecap="round"/>
+  <path d="M78 49h180" stroke="#16324f" stroke-width="12" stroke-linecap="round" opacity=".8"/>
+</svg>

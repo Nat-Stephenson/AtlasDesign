@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Community pharmacy workforce projections</title>
+  <rect width="640" height="360" fill="#edf7fa"/>
+  <path d="M77 288h490" stroke="#bdd0dc" stroke-width="4"/>
+  <g>
+    <rect x="98" y="192" width="58" height="96" rx="10" fill="#72cbe7"/><rect x="174" y="136" width="58" height="152" rx="10" fill="#005eb8"/>
+    <rect x="270" y="219" width="58" height="69" rx="10" fill="#65bea9"/><rect x="346" y="166" width="58" height="122" rx="10" fill="#008f78"/>
+    <rect x="442" y="151" width="58" height="137" rx="10" fill="#ffb81c"/><rect x="518" y="92" width="58" height="196" rx="10" fill="#00a9ce"/>
+  </g>
+  <path d="M92 222c86-24 125-121 215-79s131 3 247-89" fill="none" stroke="#16324f" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#fff" stroke="#16324f" stroke-width="5"><circle cx="92" cy="222" r="10"/><circle cx="307" cy="143" r="10"/><circle cx="554" cy="54" r="10"/></g>
+  <path d="M64 57h186M64 81h108" stroke="#16324f" stroke-width="12" stroke-linecap="round" opacity=".8"/>
+</svg>

@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: dist
+  resources:
+    - assets/**
+
+website:
+  title: "Healthcare Analytics Atlas"
+  favicon: assets/favicon.png
+  search: false
+
+format:
+  html:
+    theme: none
+    css: styles.css
+    include-before-body: partials/header.html
+    include-after-body: partials/footer.html
+    include-in-header:
+      text: |
+        <meta name="theme-color" content="#002b49">
+        <meta name="description" content="Open resources for healthcare analytics and decision science.">
+    toc: false
+    anchor-sections: false
+    smooth-scroll: true
+
+execute:
+  freeze: auto
