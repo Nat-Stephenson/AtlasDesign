@@ -6,7 +6,7 @@ project:
 
 website:
   title: "Healthcare Analytics Atlas"
-  favicon: assets/favicon.png
+  favicon: assets/atlas-new-logo.PNG
   search: false
 
 format:
