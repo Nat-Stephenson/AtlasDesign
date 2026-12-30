@@ -1,0 +1,25 @@
+---
+title: "Vidigil"
+filters:
+    - tag-list.lua
+tool-category: 
+    - Tools and Projects
+tool-tags: 
+    - Service Planning
+    - Identifying Bottlenecks
+    - Data Visualisation
+tool-language: 
+    - Python
+tool-status:
+    - Silver
+tool-author:
+    - Sammi Rosser
+tool-organisation:
+    - NHS England
+tool-link:
+    - "https://github.com/healthcare-atlas/directory"
+pub-info:
+    abstract: "Vidgil is an animation library for showing patient flows and bottlenecks."
+---
+
+{{< include ../../_resource-template.md >}}

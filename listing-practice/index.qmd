@@ -1,0 +1,26 @@
+---
+title: "Tool listing practice"
+page-layout: full
+title-block-banner: false
+listing:
+    id: practice-tools
+    contents: "entries/*.qmd"
+    template: listing.ejs 
+---
+:::: {.page-hero .detail-hero}
+::: {.site-shell}
+<h1>Tool Listing Practice</h1>
+<p class="eyebrow light">Practice Exercise</p>
+<p>This page is for listing all the wonderful tools that have been created as part of the practice exercises. Each tool has its own page with more information about it. </p>
+
+:::
+::::
+
+:::: {.section .site-shell}
+
+<h2>Explore the tools</h2>
+
+::: {#practice-tools}
+:::
+
+::::

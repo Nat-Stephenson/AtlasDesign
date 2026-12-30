@@ -1,0 +1,14 @@
+```{=html}
+<div class="list resource-grid">
+  <% for (const item of items) { %>
+    <article class="resource-card" <%= metadataAttrs(item) %>>
+      <h3>
+        <a href="<%- item.path %>"><%- item.title %></a>
+      </h3>
+      <% if (item['pub-info'] && item['pub-info'].abstract) { %>
+        <p><%- item['pub-info'].abstract %></p>
+      <% } %>
+    </article>
+  <% } %>
+</div>
+```
