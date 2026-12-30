@@ -188,6 +188,7 @@ img { max-width: 100%; }
 .info-panel dl { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-block: 24px; }
 .info-panel dt { color: var(--muted); }
 .info-panel dd { margin: 0; font-weight: 800; }
+.info-panel dd p { margin: 0; }
 .back-link { display: inline-block; margin-bottom: 25px; color: var(--blue); font-weight: 800; }
 
 .partner-strip { border-top: 1px solid var(--line); background: #edf4f7; padding-block: 48px; }
