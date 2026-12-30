@@ -7,11 +7,39 @@ function Pandoc(doc)
         table.insert(items, {pandoc.Plain({pandoc.Str(text)})})
     end
 
-    table.insert(doc.blocks, pandoc.Para({pandoc.Str("Tag list test")}))
+    local tag_html = ""
 
     if #items > 0 then
-        table.insert(doc.blocks, pandoc.BulletList(items))
+        tag_html = pandoc.write(
+pandoc.Pandoc({pandoc.BulletList(items)}), "html"
+        )
     end
 
-    return doc
+    return doc:walk({
+        RawBlock = function(element)
+            if element.format == "html" then
+                element.text = element.text:gsub(
+                    "ATLAS_TAG_LIST",
+                    function() return tag_html end
+                )
+                return element 
+            end
+        end,
+
+        RawInline = function(element)
+            if element.format == "html" then
+                element.text = element.text:gsub(
+                    "ATLAS_TAG_LIST",
+                    function() return tag_html end
+                )
+                return element 
+            end
+        end,
+
+        Str = function(element)
+            if element.text == "ATLAS_TAG_LIST" then
+                return pandoc.RawInline("html", tag_html)
+            end
+        end
+    })
 end
