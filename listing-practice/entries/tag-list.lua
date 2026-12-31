@@ -32,7 +32,7 @@ function Pandoc(doc)
       else
         table.insert(content, pandoc.Str(name))
       end
-      
+
       local affiliations = {}
       local affiliation = author.affiliation
 
@@ -76,6 +76,32 @@ function Pandoc(doc)
       pandoc.Pandoc({pandoc.BulletList(author_items)}),
       "html"
     )
+  end
+
+  local pub_info = doc.meta["pub-info"] or {}
+  local resource_links = pub_info.links or {}
+  local link_items = {}
+
+  for _, link in ipairs(resource_links) do
+    if link.name and link.url then
+      local name = pandoc.utils.stringify(link.name)
+      local url = pandoc.utils.stringify(link.url)
+
+      if url ~= "" then
+        table.insert(link_items, {
+          pandoc.Plain({pandoc.Str(name)})
+        })
+      end
+    end
+  end
+
+  table.insert(
+    doc.blocks,
+    pandoc.Para({pandoc.Str("Resource links test")})
+  )
+
+  if #link_items > 0 then
+    table.insert(doc.blocks, pandoc.BulletList(link_items))
   end
 
   return doc:walk({
