@@ -1,0 +1,56 @@
+---
+title: "Vidigi: animated queues for simulations and reality"
+tool-category:
+  - Tools and Projects
+  - Learning
+tool-tags:
+  - Service Planning
+  - Identifying Bottlenecks
+  - Data Visualisation
+tool-language:
+ - Python
+tool-status:
+  - Silver
+tool-author:
+  - name: Sammi Rosser
+    affiliation: HSMA
+    orcid: 0000-0002-9552-8988
+image: vidigi.gif
+pub-info:
+  project-type: <i class="fa-solid fa-user-graduate"></i>
+  rationale-for-status: |
+    Actively maintained package, ranked "Silver" as it is still under development and the test coverage needs expanding.
+  entry-author:
+    - name: Sammi Rosser
+      url: https://github.com/Bergam0t
+  abstract: |
+    Vidigi is an animation library for showing patient flows and bottlenecks in simulations and for historical simulation logs.
+  links:
+  - name: Code
+    url: https://github.com/hsma-tools/vidigi
+    icon: fa-brands fa-github
+  - name: Documentation
+    url: https://hsma-tools.github.io/vidigi/vidigi_docs/
+    icon: fa-solid fa-book
+  - name: Paper
+    url:
+    icon: fa-solid fa-file-contract
+  - name: PyPi
+    url: https://pypi.org/project/vidigi/
+    icon: fa-solid fa-brands fa-python
+  - name: CRAN
+    url:
+    icon: fa-solid fa-brands fa-r-project
+  - name: Website
+    url:
+    icon: fa-solid fa-globe
+date: "2025-11-21T10:36:10+00:00"
+---
+
+Vidigi is an animation library designed to support the communication of discrete event simulation models through creating animated visualiasations of patient flows and bottlenecks.
+
+However, it could in theory be used to generate animations from real-world data, providing impactful and intuitive visualisations of bottlenecks and flow within services.
+
+{{< video https://youtu.be/ZrYtJqlwGcA?si=3d7cxQSBqBXkicqg >}}
+
+<br>
