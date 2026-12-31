@@ -2,6 +2,9 @@
 <div class="list resource-grid">
   <% for (const item of items) { %>
     <article class="resource-card" <%= metadataAttrs(item) %>>
+  <% if (item.image) { %>
+    <img src="<%- item.image %>" alt="<%= item['image-alt'] || '' %>">
+  <% } %> 
       <h3>
         <a href="<%- item.path %>"><%- item.title %></a>
       </h3>
