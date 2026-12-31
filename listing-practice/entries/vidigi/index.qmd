@@ -17,11 +17,7 @@ tool-author:
   - name: Sammi Rosser
     affiliation: HSMA
     orcid: 0000-0002-9552-8988
-  - name: Dr. Sam Watson
-    affiliation: 
-      - HSMA
-      - NHS England
-    orcid: 0000-0002-9552-8988
+    url: https://github.com/Bergam0t
 image: vidigi.gif
 pub-info:
   project-type: <i class="fa-solid fa-user-graduate"></i>
@@ -31,7 +27,8 @@ pub-info:
     - name: Sammi Rosser
       url: https://github.com/Bergam0t
   abstract: |
-    Vidigi is an animation library for showing patient flows and bottlenecks in simulations and for historical simulation logs.
+    Vidigi is an animation library for showing patient flows and bottlenecks in simulations and for historical simulation logs. Vidigi is an animation library designed to support the communication of discrete event simulation models through creating animated visualiasations of patient flows and bottlenecks. 
+    However, it could in theory be used to generate animations from real-world data, providing impactful and intuitive visualisations of bottlenecks and flow within services.
   links:
   - name: Code
     url: https://github.com/hsma-tools/vidigi
@@ -51,17 +48,9 @@ pub-info:
   - name: Website
     url:
     icon: fa-solid fa-globe
-date: "2025-11-21T10:36:10+00:00"
+  publish-date: "2025-11-21T10:36:10+00:00"
 ---
 {{< include ../../../_resource-template.md >}}
-
-Author test: {{< meta tool-author.1.name >}}
-Affiliation test: {{< meta tool-author.1.affiliation >}}
-
-
-Vidigi is an animation library designed to support the communication of discrete event simulation models through creating animated visualiasations of patient flows and bottlenecks.
-
-However, it could in theory be used to generate animations from real-world data, providing impactful and intuitive visualisations of bottlenecks and flow within services.
 
 {{< video https://youtu.be/ZrYtJqlwGcA?si=3d7cxQSBqBXkicqg >}}
 
