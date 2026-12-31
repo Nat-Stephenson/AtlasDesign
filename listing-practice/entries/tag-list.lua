@@ -71,7 +71,12 @@ function Pandoc(doc)
 
   local author_html = ""
 
-  if #author_items > 0 then
+  if #author_items == 1 then
+    author_html = pandoc.write(
+      pandoc.Pandoc(author_items[1]),
+      "html"
+    )
+  elseif #author_items > 1 then
     author_html = pandoc.write(
       pandoc.Pandoc({pandoc.BulletList(author_items)}),
       "html"
