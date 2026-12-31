@@ -26,8 +26,6 @@ ATLAS_RESOURCE_LINKS
 <dt>Language/s</dt><dd>{{< meta tool-language >}}</dd>
 <dt>Status</dt><dd>{{< meta tool-status >}}</dd>
 <dt>Rationale</dt><dd>{{< meta pub-info.rationale-for-status >}}</dd>
-
-
 </dl>
 
 :::
