@@ -4,7 +4,9 @@ page-layout: full
 title-block-banner: false
 listing:
     id: practice-tools
-    contents: "entries/*.qmd"
+    contents: 
+    - "entries/*.qmd"
+    - "entries/*/index.qmd"
     template: listing.ejs 
 ---
 :::: {.page-hero .detail-hero}
