@@ -186,8 +186,8 @@ img { max-width: 100%; }
 .article-panel h2 { font-family: "DM Serif Display", serif; font-size: 36px; font-weight: 400; }
 .article-panel p, .article-panel li { color: var(--muted); line-height: 1.75; }
 .info-panel dl { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-block: 24px; }
-.info-panel dt { color: var(--muted); }
-.info-panel dd { margin: 0; font-weight: 800; }
+.info-panel dt { color: var(--blue); }
+.info-panel dd { margin: 0; font-weight: 500; }
 .info-panel dd p { margin: 0; }
 .back-link { display: inline-block; margin-bottom: 25px; color: var(--blue); font-weight: 800; }
 
