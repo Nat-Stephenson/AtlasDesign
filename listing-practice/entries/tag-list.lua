@@ -87,24 +87,34 @@ function Pandoc(doc)
       local name = pandoc.utils.stringify(link.name)
       local url = pandoc.utils.stringify(link.url)
 
-      if url ~= "" then
+      if url:match("^https?://") then
         table.insert(link_items, {
-          pandoc.Plain({pandoc.Str(name)})
+          pandoc.Plain({
+            pandoc.Link({pandoc.Str(name)}, url)
+          })
         })
       end
     end
   end
 
-  table.insert(
-    doc.blocks,
-    pandoc.Para({pandoc.Str("Resource links test")})
-  )
-
-  if #link_items > 0 then
-    table.insert(doc.blocks, pandoc.BulletList(link_items))
-  end
-
   return doc:walk({
+    Para = function(element)
+      if pandoc.utils.stringify(element) == "ATLAS_RESOURCE_LINKS" then
+        if #link_items > 0 then
+          return {
+            pandoc.Header(3, {
+              pandoc.Str("Resource"),
+              pandoc.Space(),
+              pandoc.Str("Links")
+            }),
+            pandoc.BulletList(link_items)
+          }
+        end
+
+        return {}
+      end
+    end,
+
     RawBlock = function(element)
       if element.format == "html" then
         element.text = element.text:gsub(
