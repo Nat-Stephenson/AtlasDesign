@@ -15,6 +15,23 @@ pandoc.Pandoc({pandoc.BulletList(items)}), "html"
         )
     end
 
+    local author_items = {}
+
+    for _, author in ipairs(doc.meta["tool-author"] or {}) do
+        if author.name then
+            local name = pandoc.utils.stringify(author.name)
+            table.insert(author_items, {pandoc.Plain({pandoc.Str(name)})})
+        end
+    end
+
+    local author_html = ""
+
+    if #author_items > 0 then
+        author_html = pandoc.write(
+            pandoc.Pandoc({pandoc.BulletList(author_items)}), "html"
+        )
+    end
+
     return doc:walk({
         RawBlock = function(element)
             if element.format == "html" then
@@ -39,6 +56,8 @@ pandoc.Pandoc({pandoc.BulletList(items)}), "html"
         Str = function(element)
             if element.text == "ATLAS_TAG_LIST" then
                 return pandoc.RawInline("html", tag_html)
+            elseif element.text == "ATLAS_AUTHOR_LIST" then
+                return pandoc.RawInline("html", author_html)
             end
         end
     })

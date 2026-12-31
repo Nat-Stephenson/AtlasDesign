@@ -1,8 +1,10 @@
 ---
 title: "Vidigi: animated queues for simulations and reality"
+filters:
+  - ../tag-list.lua
 tool-category:
   - Tools and Projects
-  - Learning
+  - Learn and Connect
 tool-tags:
   - Service Planning
   - Identifying Bottlenecks
@@ -14,6 +16,11 @@ tool-status:
 tool-author:
   - name: Sammi Rosser
     affiliation: HSMA
+    orcid: 0000-0002-9552-8988
+  - name: Dr. Sam Watson
+    affiliation: 
+      - HSMA
+      - NHS England
     orcid: 0000-0002-9552-8988
 image: vidigi.gif
 pub-info:
@@ -46,6 +53,11 @@ pub-info:
     icon: fa-solid fa-globe
 date: "2025-11-21T10:36:10+00:00"
 ---
+{{< include ../../../_resource-template.md >}}
+
+Author test: {{< meta tool-author.1.name >}}
+Affiliation test: {{< meta tool-author.1.affiliation >}}
+
 
 Vidigi is an animation library designed to support the communication of discrete event simulation models through creating animated visualiasations of patient flows and bottlenecks.
 

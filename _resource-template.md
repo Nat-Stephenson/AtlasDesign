@@ -17,7 +17,7 @@
 <dl><dt>Status</dt><dd>{{< meta tool-status >}}</dd>
 <dt>Language</dt><dd>{{< meta tool-language >}}</dd>
 <dt>Tags</dt><dd class="tool-tags">ATLAS_TAG_LIST</dd>
-<dt>Author</dt><dd>{{< meta tool-author >}}</dd>
+<dt>Author</dt><dd>ATLAS_AUTHOR_LIST</dd>
 </dl>
 <a class="button button-primary" href="https://github.com/healthcare-atlas/directory">Visit resource →</a>
 :::
