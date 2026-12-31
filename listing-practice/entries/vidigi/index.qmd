@@ -1,5 +1,5 @@
 ---
-title: "Vidigi: animated queues for simulations and reality"
+title: "Vidigi"
 filters:
   - ../tag-list.lua
 tool-category:
@@ -50,7 +50,16 @@ pub-info:
     icon: fa-solid fa-globe
   publish-date: "2025-11-21T10:36:10+00:00"
 ---
+::: {.page-hero .detail-hero}
+::: {.site-shell}
+<p class="eyebrow light">Resource Page For</p>
+<h1>Vidigi</h1>
+<p>Animated queues for simulations and reality</p>
+:::
+:::
+::: {.section .site-shell}
 {{< include ../../../_resource-template.md >}}
+:::
 
 {{< video https://youtu.be/ZrYtJqlwGcA?si=3d7cxQSBqBXkicqg >}}
 
